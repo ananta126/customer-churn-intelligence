@@ -1,0 +1,13 @@
+[project]
+name = "customer-churn-intelligence"
+version = "0.1.0"
+description = "An end-to-end data analytics, data engineering, and machine learning project for customer churn prediction."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
